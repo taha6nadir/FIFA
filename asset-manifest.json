@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/FIFA/static/css/main.62a1ba52.css",
-    "main.js": "/FIFA/static/js/main.a3e9f1df.js",
-    "index.html": "/FIFA/index.html",
-    "main.62a1ba52.css.map": "/FIFA/static/css/main.62a1ba52.css.map",
-    "main.a3e9f1df.js.map": "/FIFA/static/js/main.a3e9f1df.js.map"
+    "main.css": "/static/css/main.62a1ba52.css",
+    "main.js": "/static/js/main.a3e9f1df.js",
+    "index.html": "/index.html",
+    "main.62a1ba52.css.map": "/static/css/main.62a1ba52.css.map",
+    "main.a3e9f1df.js.map": "/static/js/main.a3e9f1df.js.map"
   },
   "entrypoints": [
     "static/css/main.62a1ba52.css",
